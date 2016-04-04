@@ -24,7 +24,7 @@ This wiki outlines a design for issue #15
 * Invoice line-items should link back to the `Product` that they apply to, for reporting purposes.
 
 ## Invoice UI changes
-The dashboard should not report `VOID` invoices which have no payments applied (i.e. invoice status is `VOID`)
+The dashboard should not report `VOID` invoices which have no payments applied (i.e. invoice status is `VOID`) -- most people only care about the most recent invoice they have for a cart, as well as all of the invoices that are paid and refunded.
 
 ## Payments
 * Payments derive from `PaymentBase` -- each `PaymentBase` will need to be able to generate a reference for displaying with the invoice
