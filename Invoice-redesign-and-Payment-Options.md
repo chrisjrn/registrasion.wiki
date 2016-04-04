@@ -2,8 +2,8 @@ This wiki outlines a design for issue #15
 
 ## InvoiceController changes
 * `InvoiceController` has a `get_remaining_balance()` method
-* `InvoiceController.pay()` no longer exists
-* `InvoiceController.refund()` no longer exists
+* `InvoiceController.pay()` no longer exists -- add to testing helper controller?
+* `InvoiceController.refund()` no longer exists -- add to testing helper controller?
 * Add `evaluate_payments()` method to `InvoiceController`
  * Changes the invoice status (see below)
  * Marks a cart as released if refunds are applied such that the remaining balance becomes positive again
