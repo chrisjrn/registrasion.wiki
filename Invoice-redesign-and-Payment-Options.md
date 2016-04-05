@@ -29,6 +29,7 @@ The dashboard should not report `VOID` invoices which have no payments applied (
 ## Payments
 * Payments derive from `PaymentBase` -- each `PaymentBase` will need to be able to generate a reference for displaying with the invoice
 * Refunds are payments with a negative value -- how they're modelled at the payment app's end is left to the payment app!
+* Once credit notes are implemented, the standard way of producing a refund should be to issue a credit note against the invoice -- the subsequent credit note can be applied to an invoice for cancellation fees or refunded there.
 * `PaymentBase` objects should *never* be deleted
 
 * Carts should validate themselves and extend their reservation by 10 minutes to allow for payment.
