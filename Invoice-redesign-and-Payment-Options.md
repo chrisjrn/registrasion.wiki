@@ -15,9 +15,9 @@ This wiki outlines a design for issue #15
  * `VOID`
  * `REFUNDED`
  * `PAID`
- * `OVERPAID`
- * `PARTIALLY_REFUNDED`
-* `PARTIALLY_REFUNDED`, `REFUNDED`, and `VOID` look the same; as do `PAID`, and `OVERPAID` to the end-user
+ * -`OVERPAID`-
+ * -`PARTIALLY_REFUNDED-`
+* *UPDATE*: `OVERPAID`, and `PARTIALLY_REFUNDED` have been retired in favour of credit notes.
 
 * Denormalise issue date for invoice
 * Denormalise due date for invoice
