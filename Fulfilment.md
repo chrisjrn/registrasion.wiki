@@ -20,3 +20,4 @@
 * There should be a page containing an attendee's manifest, along with their claimed status
   * Attendee can be found by barcode ID (airline-style 6-character code), name (invoiced name or badge name), or numeric ID
 * For each item type/group, there should be a page for all attendees along with claimed status -- this allows reconciling a paper roll/checklist with a 
+* Fulfilment items should be able to display an alert
